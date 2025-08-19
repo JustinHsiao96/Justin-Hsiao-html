@@ -1,0 +1,75 @@
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    overflow:hidden;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+
+}
+
+head {
+  text-align: center;
+}
+
+header{
+    text-align: center;
+}
+
+nav {
+  background-color: gray;
+}
+
+
+footer img {
+    width: 2%;
+    margin-right: 15px;
+}
+
+
+
+
+footer {
+  background-color: gray;
+  color: #fff;
+  text-align: center;
+  padding: 5px;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: gray;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change the link color to #111 (black) on hover */
+li a:hover {
+  background-color: #111;
+}
+
+.main{
+  text-align: center;
+  height: 600px;
+  line-height: 1.7;
+}
+
