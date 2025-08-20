@@ -76,16 +76,22 @@ nav li a:hover {
     gap: 20px; 
   
 } 
+
+.page3 {
+    display:flex;
+    justify-content: space-between;
+    gap: 20px;
+}
   
    
-.left-section, .right-section { 
+.left-section3, .right-section3 { 
     flex: 1; 
     padding: 20px; 
   
 } 
   
 
-.left-section { 
+.left-section3 { 
     background-color: #ff6347; 
     color: white; 
   
@@ -93,7 +99,7 @@ nav li a:hover {
   
    
   
-.right-section { 
+.right-section3 { 
     background-color: #7fffd4; 
     color: black; 
   
@@ -101,7 +107,35 @@ nav li a:hover {
   
    
   
-.left-section h2, .right-section h2 { 
+.left-section3 h2, .right-section3 h2 { 
+    margin-top: 0; 
+  
+} 
+
+.left-section1, .right-section1 { 
+    flex: 1; 
+    padding: 20px; 
+  
+} 
+  
+
+.left-section1 { 
+    background-color: #ff6347; 
+    color: white; 
+  
+} 
+  
+   
+  
+.right-section1 { 
+    background-color: #7fffd4; 
+    color: black; 
+  
+} 
+  
+   
+  
+.left-section1 h2, .right-section1 h2 { 
     margin-top: 0; 
   
 } 
@@ -132,6 +166,8 @@ nav li a:hover {
     margin-right: 15px; 
   
 } 
+
+
 
 
 
